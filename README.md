@@ -19,7 +19,7 @@
 ---
 **软件**  
 槽波数据处理软件采用煤矿地震槽波探测CSSWD软件完成
-[软件主界面](images/index.png)
+![软件主界面](images/index.png)
 
 ---
 **Statement**  
