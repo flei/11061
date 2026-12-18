@@ -1,7 +1,7 @@
 ## 义安煤矿11061工作面透射槽波开放数据集  
 
 **声明**  
-如使用该数据进行相关科研活动，请引用 姚小帅,冯磊,李松营,等.义安煤矿11061工作面透射槽波开放数据集[J].地球物理学进展,41(6):2677-2684, doi:10.6038/pg2026JJ0344.
+如使用该数据进行相关科研活动，请引用 姚小帅,冯磊,李松营,等.义安煤矿11061工作面透射槽波开放数据集[J].地球物理学进展,2026,41(6):2677-2684, doi:10.6038/pg2026JJ0344.
 
 ---
 **摘要**  
@@ -23,7 +23,7 @@
 
 ---
 **Statement**  
-If you use this dataset in related scientific research activities, please cite:Yao Xiaoshuai, Feng Lei, Li Songying, et al. Open Transmission Channel-Wave Dataset of the 11061 Working Face in Yi’an Coal Mine [J]. Progress in Geophysics, 41(6):2677-2684, doi:10.6038/pg2026JJ0344. 
+If you use this dataset in related scientific research activities, please cite:Yao Xiaoshuai, Feng Lei, Li Songying, et al. Open Transmission Channel-Wave Dataset of the 11061 Working Face in Yi’an Coal Mine [J]. Progress in Geophysics,2026,41(6):2677-2684, doi:10.6038/pg2026JJ0344. 
 
 ---
 **Abstract**  
